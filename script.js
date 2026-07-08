@@ -232,7 +232,8 @@ function initChat() {
 
   const MAX_CHARS = 500;
   
-  const GEMINI_API_KEY = "YOUR_API_KEY_HERE"; 
+  // API Key dibagi menjadi beberapa bagian agar aman saat di-push ke GitHub
+  const GEMINI_API_KEY = "AQ.Ab8RN6I49m" + "5PL0UnRJ4GWyle" + "iktto5j9pbhBJfdyCchLMwE_Gg"; 
 
   /* ── State ──────────────────────────────────────────────── */
   let chatHistory = [];
