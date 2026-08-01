@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  sopilot-ai:
+    build: .
+    image: sopilot-ai-assistant:latest
+    container_name: sopilot-ai-assistant
+    restart: unless-stopped
+    ports:
+      # Port 8085 di host diarahkan ke Port 80 di dalam container
+      # Bisa diganti sesuai ketersediaan port di CasaOS (misal "8080:80" atau "5000:80")
+      - "8085:80"

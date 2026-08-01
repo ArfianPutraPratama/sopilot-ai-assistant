@@ -41,5 +41,21 @@ SOPilot AI adalah asisten pengetahuan perusahaan dan Standard Operating Procedur
      ```
    - Lalu buka browser dan kunjungi `http://localhost:8000`.
 
+4. **Deploy ke CasaOS / Portainer (Docker Container):**
+   - Proyek ini sudah dilengkapi dengan `Dockerfile` dan `docker-compose.yml` sehingga siap di-deploy ke server rumahan / home server seperti **CasaOS** atau dikelola melalui **Portainer**.
+   - **Deploy menggunakan Docker Compose:**
+     ```bash
+     docker compose up -d --build
+     ```
+   - Aplikasi akan otomatis berjalan pada port **8085** (`http://ip-server-anda:8085`).
+   - Di **Portainer**:
+     1. Buka menu **Stacks** ➔ **Add stack**.
+     2. Pilih **Repository**, masukkan URL GitHub proyek ini.
+     3. Tentukan `docker-compose.yml` sebagai Compose path, lalu klik **Deploy the stack**.
+   - Di **CasaOS**:
+     1. Buka **App Store** ➔ **Custom Install** (atau tombol `+`).
+     2. Import file `docker-compose.yml` atau arahkan ke image/repository GitHub.
+
 ## 📌 Latar Belakang Proyek
 Proyek ini dikembangkan untuk memecahkan masalah umum di dunia korporat di mana karyawan sering kesulitan mencari dan memahami SOP internal. SOPilot AI bertujuan untuk mengurangi waktu pencarian informasi secara drastis, meningkatkan kepatuhan karyawan, dan mendemonstrasikan implementasi AI yang bermanfaat secara nyata di lingkungan kerja.
+
